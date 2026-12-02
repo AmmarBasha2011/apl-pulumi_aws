@@ -1,0 +1,18 @@
+{
+  "name": "pulumi_aws",
+  "version": "1.0.0",
+  "title": "مكتبة pulumi_aws للغة APL",
+  "description": "بولومي لأمازون. كلمات عربية للغة APL تلف حزمة pulumi_aws.",
+  "entry": "pulumi_aws_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pulumi-aws"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pulumi_aws"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pulumi_aws"
+}
